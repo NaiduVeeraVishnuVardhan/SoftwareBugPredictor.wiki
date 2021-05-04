@@ -10,7 +10,7 @@ feature/results_page
 ### How to Create a feature branch 
 
 ### Diagram of Git Strategy
-![Diagram of Git Strategy](https://imgur.com/ghu6b0M)
+![Diagram of Git Strategy](images/diagram.png)
 
 ### What is Git Flow 
 https://danielkummer.github.io/git-flow-cheatsheet/
